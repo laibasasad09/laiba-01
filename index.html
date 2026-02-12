@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentine ❤️</title>
+    <link rel="stylesheet" href="css/sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <!-- Use relative path or URL instead of local path -->
+        <source src="C:\Users\Jaweriya\Desktop\laiba project\assest\backgroundmusicforvideos-romantics-love-valentines-day-481993.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container"></div>
+    
+    <!-- Main Content Container -->
+    <div class="container">
+        <!-- Opening Proposal Screen -->
+        <section id="proposal-screen" class="screen active">
+            <div class="proposal-content">
+                <h1 class="title">Will you be my Valentine?</h1>
+                <div class="heart-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">
+                        <i class="fas fa-heart"></i> Yes, Absolutely!
+                    </button>
+                    <button id="no-btn" class="btn no-btn">
+                        <i class="fas fa-smile"></i> No, Sorry
+                    </button>
+                </div>
+                <p class="hint">Life is an incredible journey, and I want to spend every single second of it with you ❤️</p>
+            </div>
+        </section>
+
+        <!-- Valentine Wish Screen -->
+        <section id="wish-screen" class="screen">
+            <div class="proposal-content">
+                <h1 class="title">Happy Valentine's Day, My Love!</h1>
+                <div class="heart-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="buttons">
+                    <button id="next-btn" class="btn next-btn">
+                        <i class="fas fa-heart"></i> NEXT
+                    </button>
+                </div>
+                <p class="hint">You are the most beautiful chapter in my life💕</p>
+            </div>
+        </section>
+
+        <!-- Gift Selection Section -->
+        <section id="gift-screen" class="screen">
+            <div class="screen-header">
+                <h2>Something Special For You <br> MY FOREVER <i class="fas fa-gift"></i></h2>
+                <p class="subtitle">Pick one of these special gifts for you</p>
+            </div>
+            
+            <div class="gift-cards">
+                <!-- Gift 1 - Question Box -->
+                <div class="gift-card" data-gift="1">
+                    <div class="card-front">
+                        <div class="gift-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h3>Quiz</h3>
+                        <p>A special quiz just for you</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Click to reveal</p>
+                    </div>
+                </div>
+                
+                <!-- Gift 2 - Love Letter -->
+                <div class="gift-card" data-gift="2">
+                    <div class="card-front">
+                        <div class="gift-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Love Letter</h3>
+                        <p>Heartfelt words from me to you</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Click to reveal</p>
+                    </div>
+                </div>
+                
+                <!-- Gift 3 - Photo Gallery -->
+                <div class="gift-card" data-gift="3">
+                    <div class="card-front">
+                        <div class="gift-icon">
+                            <i class="fas fa-images"></i>
+                        </div>
+                        <h3>Photo Gallery</h3>
+                        <p>Memories we'll create together</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Click to reveal</p>
+                    </div>
+                </div>
+                
+                <!-- Gift 4 - Video Player -->
+                <div class="gift-card" data-gift="4">
+                    <div class="card-front">
+                        <div class="gift-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Video Message</h3>
+                        <p>A special video just for you</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Click to reveal</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="back-to-proposal" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Proposal
+            </button>
+        </section>
+
+        <!-- Gift 1: Question Box Modal -->
+        <div id="gift1-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2><i class="fas fa-question-circle"></i> Quiz For You My Love 😚</h2>
+                
+                <!-- Question 1 -->
+                <div class="question-container" data-question="1">
+                    <p class="question-text">Where do I plan to spend the rest of my life with you? 🥺</p>
+                    
+                    <form class="question-form" data-question="1">
+                        <div class="option">
+                            <input type="radio" id="q1-option1" name="q1" value="Pairs">
+                            <label for="q1-option1">Pairs</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1-option2" name="q1" value="In Your Heart">
+                            <label for="q1-option2">In Your Heart</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1-option3" name="q1" value="Anywhere with you">
+                            <label for="q1-option3">Anywhere as long as it's with you</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1-option4" name="q1" value="Our cozy home">
+                            <label for="q1-option4">Our Cozy little home together</label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-container" data-question="2">
+                    <p class="question-text">If you had to describe me in just three words, what would they be?</p>
+                    
+                    <form class="question-form" data-question="2">
+                        <div class="option">
+                            <input type="radio" id="q2-option1" name="q2" value="My Peace, My Comfort, My Home">
+                            <label for="q2-option1">My Peace, My Comfort, My Home 🤍</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q2-option2" name="q2" value="Loyal, Understanding, Supportive">
+                            <label for="q2-option2">Loyal, Understanding, Supportive ❤️</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q2-option3" name="q2" value="Soft Soul, My Destiny, My Forever">
+                            <label for="q2-option3">Soft Soul, My Destiny, My Forever ♾️</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q2-option4" name="q2" value="Cute, Funny, Adorable">
+                            <label for="q2-option4">Cute, Funny, Adorable 😄</label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-container" data-question="3">
+                    <p class="question-text">What's one thing I do that always makes you feel loved?</p>
+                    
+                    <form class="question-form" id="valentine-question-form" data-question="3">
+                        <div class="option">
+                            <input type="radio" id="q3-option1" name="q3" value="Your little efforts">
+                            <label for="q3-option1">The little efforts you make just for me ✨</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q3-option2" name="q3" value="Your comforting hugs ">
+                            <label for="q3-option2"> Your comforting hugs that make me feel safe ❤️ </label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q3-option3" name="q3" value="Understanding without words">
+                            <label for="q3-option3">The way you understand me without words </label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q3-option4" name="q3" value="Everything about us">
+                            <label for="q3-option4">Everything about us makes it special 💖</label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-container" data-question="4">
+                    <p class="question-text">What makes our relationship special to you?</p>
+                    
+                    <form class="question-form" data-question="4">
+                        <div class="option">
+                            <input type="radio" id="q4-option1" name="q4" value="The way you look at me">
+                            <label for="q4-option1">The way you look at me with so much affection ✨</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4-option2" name="q4" value="Your unexpected hugs">
+                            <label for="q4-option2">Your unexpected hugs and surprises</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4-option3" name="q4" value="How you remember things">
+                            <label for="q4-option3">How you remember little things about me ❤️ </label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4-option4" name="q4" value="nothing">
+                            <label for="q4-option4">Nothing</label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Navigation and Submit Buttons -->
+                <div class="quiz-navigation">
+                    <button id="prev-question" class="nav-btn">
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    
+                    <button id="submit-quiz" class="submit-btn">
+                        <i class="fas fa-heart"></i> Submit All Answers
+                    </button>
+                    
+                    <button id="next-question" class="nav-btn">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Quiz Progress -->
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <p class="progress-text">Question <span id="current-question">1</span> of 4</p>
+                </div>
+
+                <!-- Response Area -->
+                <div id="quiz-response" class="hidden">
+                    <div class="heart-pulse">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p class="response-text">Thank you for your answers! ❤️</p>
+                    <div id="answers-summary"></div>
+                    <p>Our love story gets more beautiful with every answer! 💕</p>
+                </div>
+                
+                <button class="back-to-gifts">
+                    <i class="fas fa-gift"></i> Back to Gifts
+                </button>
+            </div>
+        </div>
+
+       <!-- Gift 2: Love Letter Modal -->
+<!-- Gift 2: Love Letter Modal -->
+<div id="gift2-modal" class="modal">
+    <div class="modal-content">
+        <!-- Close Button -->
+        <button class="close-modal" aria-label="Close">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <!-- Letter Header -->
+        <div class="letter-modal-header">
+            <div class="letter-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h2>A Letter For My Husband</h2>
+            <p class="letter-subtitle">From my heart to yours ❤️</p>
+        </div>
+        
+        <!-- Letter Container -->
+        <div class="letter-scroll-container">
+            <div class="letter-paper">
+                <!-- Letter Date -->
+               <!---- <div class="letter-date">
+                    <span class="date-icon">💌</span>
+                    Valentine's Day
+                </div> -->
+                
+                <!-- Letter Content (Fully displayed) -->
+                <div class="letter-content">
+                    <p class="letter-greeting">My Forever,</p>
+                    
+                    <div class="letter-body">
+                        <p>If you've reached this part, then you already know… this wasn't just a website it was a small piece of my heart made specially for you. Every word, every detail carries a feeling I sometimes don't even know how to say out loud <br> 
+                        You came into my life and slowly became my comfort, my strength, and my happiest place. With you, I feel understood without explaining, supported without asking, and loved without conditions. You make ordinary days feel special just by being there. <br>
+                        I don't promise a perfect life, but I promise a real one full of honesty, respect, laughter, growth, and standing beside each other no matter what. I promise to choose you in every phase, every challenge, and every beautiful moment we create together. <br>
+                        Thank you for loving me the way you do. Thank you for being my partner, my safe place, and my forever person. And if life ever asks me again who I want beside me… my answer will always be you.
+                        </p>
+                        <p class="valentine-wish">Happy Valentine's Day My Love🤍</p>
+                    </div>
+                    
+                    <!-- Letter Closing -->
+                    <div class="letter-closing">
+                        <div class="closing-line"></div>
+                        <p class="closing-text">Forever yours,</p>
+                        <p class="signature">Laboo ♾️💖</p>
+                    </div>
+                </div>
+                
+                <!-- Decorative Footer -->
+                <div class="letter-footer">
+                    <div class="heart-decoration">
+                        <span>❤️</span>
+                        <span>🤍</span>
+                        <span>💕</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="letter-actions">
+            <button class="back-to-gifts">
+                <i class="fas fa-gift"></i> Back to Gifts
+            </button>
+        </div>
+    </div>
+</div>
+   <!-- Gift 3: Photo Modal with Scrollable Content -->
+<div id="gift3-modal" class="modal">
+  <div class="modal-content scrollable-modal">
+    <!-- Close Button -->
+    <span class="close-modal">&times;</span>
+
+    <!-- Modal Header -->
+    <h2><i class="fas fa-images"></i> My Forever Valentine 💖 </h2>
+
+    <!-- Scrollable Container -->
+    <div class="gallery-container">
+      
+      <!-- Main Image -->
+      <div class="main-image">
+        <img id="main-gallery-img" src="assest/love.png" alt="Romantic sunset">
+        
+        <!-- Caption under Image -->
+        <div id="image-caption">You + me = 💖</div>
+
+        <!-- Paragraph under Image -->
+        <div id="image-description">
+          <p>Happy Valentine's Day, my love. Every moment with you feels like a dream I never want to wake up from. You are my heart, my home, and my future all wrapped into one. I can't wait to spend the rest of my life with you, building memories, sharing laughter, and facing everything together. Thank you for loving me the way you do perfectly and endlessly ❤️."</p>
+        </div>
+      </div>
+
+      <!-- Back Button -->
+      <button class="back-to-gifts">
+        <i class="fas fa-gift"></i> Back to Gifts
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+        <!-- Gift 4: Video Player Modal -->
+       <!-- Gift 4: Video Player Modal -->
+<div id="gift4-modal" class="modal">
+    <div class="modal-content video-modal-content">
+        <!-- Close Button -->
+        <button class="close-modal" aria-label="Close video">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <!-- Video Header -->
+        <div class="video-header">
+            <div class="video-header-hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h2><i class="fas fa-play-circle"></i> My Heartfelt Message</h2>
+            <p class="video-subtitle">A special video just for you ❤️</p>
+        </div>
+        
+        <!-- Video Container -->
+        <div class="video-wrapper-modern">
+            <div class="video-frame">
+                <video id="valentine-video" class="valentine-video-player" poster="assest/love 2 video.mp4">
+                    <source src="assest/love 2 video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                
+                <!-- Custom Video Overlay -->
+                <div class="video-overlay-modern" id="video-overlay">
+                    <div class="play-button-large">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <p>Click to play this special message</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MODERN VIDEO CONTROLS - Beautiful UI Design -->
+        <div class="video-controls-modern">
+            <!-- Play/Pause Button -->
+            <button id="play-pause" class="control-btn play-pause-btn">
+                <i class="fas fa-play"></i>
+                <span class="btn-text">Play</span>
+            </button>
+            
+            <!-- Mute/Unmute Button -->
+            <button id="mute-video" class="control-btn mute-btn">
+                <i class="fas fa-volume-up"></i>
+                <span class="btn-text">Mute</span>
+            </button>
+            
+            <!-- Fullscreen Button -->
+            <button id="fullscreen" class="control-btn fullscreen-btn">
+                <i class="fas fa-expand"></i>
+                <span class="btn-text">Fullscreen</span>
+            </button>
+            
+            <!-- Video Time Display (Optional) -->
+            <div class="video-time-badge">
+                <i class="far fa-heart"></i>
+                <span>Forever</span>
+            </div>
+        </div>
+        
+        <!-- Romantic Message -->
+        <div class="video-love-message">
+            <span class="love-quote">"</span>
+            <p>Every moment with you is worth watching forever</p>
+            <span class="love-quote">"</span>
+        </div>
+        
+        <!-- Back to Gifts Button -->
+        <div class="video-footer">
+            <button class="back-to-gifts video-back-btn">
+                <i class="fas fa-gift"></i> Back to Gifts
+            </button>
+        </div>
+        
+        <!-- Floating Hearts Decoration -->
+        <div class="video-floating-hearts">
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+        </div>
+    </div>
+</div>
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="music-toggle" class="music-btn">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <div class="music-tooltip">Toggle Background Music</div>
+    </div>
+
+    <!-- Heart Burst Animation Container -->
+    <div id="heart-burst-container"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
